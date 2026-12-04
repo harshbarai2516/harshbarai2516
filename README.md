@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/harsh-barai-86abb5185/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:harshbarai52@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://YOUR-PORTFOLIO-URL"><img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://portfolio-git-main-johnwick3690s-projects.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 </p>
  
 ---
@@ -59,7 +59,7 @@ I'm a full-stack developer based in Nagpur, India, with hands-on experience ship
 - **How it's built:** [architecture in one line, e.g. Next.js frontend, Express API, MySQL, auth, deployment]
 - **Highlight:** [one hard problem you solved: real-time updates, role-based access, performance, etc.]
 - **Stack:** `Next.js` · `Node.js` · `Express` · `MySQL` · `Tailwind CSS`
-- 🔗 [Live demo](https://YOUR-OPSFLOW-DEMO) · [Source](https://github.com/harshbarai2516/OpsFlow)
+- 🔗 [Live demo](https://opsflow-nine-alpha.vercel.app/) · [Source](https://github.com/harshbarai2516/opsflow)
  
 ### 🏨 [AlmaHotels](https://github.com/harshbarai2516/AlmaHotels)
 > **[One-line pitch: what AlmaHotels does.]**
@@ -68,7 +68,7 @@ I'm a full-stack developer based in Nagpur, India, with hands-on experience ship
 - **How it's built:** [architecture in one line]
 - **Highlight:** [one thing you're proud of]
 - **Stack:** `[your stack here]`
-- 🔗 [Live demo](https://YOUR-ALMAHOTELS-DEMO) · [Source](https://github.com/harshbarai2516/AlmaHotels)
+- 🔗 [Live demo](https://almahotels.vercel.app/) · [Source](https://github.com/harshbarai2516/almahotels)
  
 ### 🎨 [Personal Portfolio](https://github.com/harshbarai2516/YOUR-PORTFOLIO-REPO)
 > A bold, editorial-style developer portfolio with custom animation and a modular, easy-to-extend structure.
@@ -76,7 +76,7 @@ I'm a full-stack developer based in Nagpur, India, with hands-on experience ship
 - **How it's built:** Next.js + TypeScript, component-per-section architecture, backend-ready project structure
 - **Highlight:** Custom scroll-driven animation connecting every section, built to stay professional and performant
 - **Stack:** `Next.js` · `TypeScript` · `Tailwind CSS`
-- 🔗 [Live site](https://YOUR-PORTFOLIO-URL) · [Source](https://github.com/harshbarai2516/YOUR-PORTFOLIO-REPO)
+- 🔗 [Live site](https://portfolio-git-main-johnwick3690s-projects.vercel.app/) · [Source](https://github.com/harshbarai2516/portfolio)
  
 ---
  
@@ -94,18 +94,10 @@ I'm a full-stack developer based in Nagpur, India, with hands-on experience ship
  
 ---
  
-## 📊 GitHub Stats
- 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=harshbarai2516&show_icons=true&hide_border=true&theme=default" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshbarai2516&layout=compact&hide_border=true" alt="Top languages"/>
-</p>
- 
----
  
 ## 🎓 Education
  
-**B.Tech**, Pune University (2024)
+**B.E**, Pune University (2024)
  
 ---
  
@@ -113,5 +105,5 @@ I'm a full-stack developer based in Nagpur, India, with hands-on experience ship
  
 I'm actively looking for a **full-stack developer role** where I can own features end to end and ship to real users.
  
-📧 [harshbarai52@gmail.com](mailto:harshbarai52@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/harsh-barai-86abb5185/) · 🌐 [Portfolio](https://YOUR-PORTFOLIO-URL)
+📧 [harshbarai52@gmail.com](mailto:harshbarai52@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/harsh-barai-86abb5185/) · 🌐 [Portfolio](https://portfolio-git-main-johnwick3690s-projects.vercel.app)
  
